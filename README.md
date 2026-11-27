@@ -44,7 +44,7 @@ Cada projeto possui seu próprio `README.md` com instruções específicas de ex
 
 ### Fluxo típico de telemetria
 
-```text
+
 Aplicação instrumentada
         │
         ├── APM (traces) ──────┐
@@ -71,6 +71,5 @@ Antes de executar qualquer laboratório, garanta que você tem instalado:
 
 ### 1. Clonar o repositório
 
-```bash
 git clone https://github.com/Giorgio-Ferraciolli/datadog-apm-integration.git
 cd datadog-apm-integration
